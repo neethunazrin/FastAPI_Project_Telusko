@@ -1,0 +1,26 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# front end node_modules
+.node_modules/
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+EOF
